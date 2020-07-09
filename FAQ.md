@@ -18,9 +18,18 @@ For more info, you can follow this link - https://developer.apple.com/library/ar
 2. Ensure that you have the framework added in **Frameworks, Libraries, and Embed Content** under **Target settings - General**. Change **Embed status** from - **'Do not Embed'** to **'Embed & Sign'**.
 
 ##
+
 **Question:** Is Capacitor supported in Razorpay Cordova Plugin? 
 
-**Answer:** No we don't support Capacitor in our plugin right now, but you guys can create it as a feature request from **new issue** -> **feature request**. If it is already been raised then you can upvote it. It will help us to prioritize it in the future.
+**Answer:** No we don't support Capacitor in our plugin as it has its own demerits - follow this [link](https://capacitorjs.com/docs/getting-started/dependencies#ios-development) for more details.
+
+##
+
+##
+
+**Question:** What is the process for raising a request for new feature? 
+
+**Answer:** If you think of a new feature that can add more values or if that should be included in our plugin, please raise a pull request or create a feature request from **New Issue** -> **Feature Request**.
 
 ##
 
