@@ -1,7 +1,15 @@
 ## This is a WIP FAQ for Razorpay | Frequently asked questions about the Razorpay Checkout
 
-These FAQ's include usually faced integration problems of Razorpay.
 ## FAQ
+
+**Question:** What is order id and how to implement it? 
+
+**Answer:** Order id helps you associate every payment with an order, thus preventing multiple payments. 
+
+For more details and integration process follow this [link](https://razorpay.com/docs/api/orders/).
+
+##
+
 **Question:** What should you do if you see the following error? 
 ```
 dyld: Library not loaded: @rpath/libswiftCoreGraphics.dylib
@@ -25,9 +33,7 @@ For more info, you can follow this link - https://developer.apple.com/library/ar
 
 ##
 
-##
-
-**Question:** What is the process for raising a request for new feature? 
+**Question:** What is the process for raising a request for a new feature? 
 
 **Answer:** If you think of a new feature that can add more values or if that should be included in our plugin, please raise a pull request or create a feature request from **New Issue** -> **Feature Request**.
 
